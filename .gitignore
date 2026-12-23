@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Production build
+dist/
+build/
+
+# AWS private keys
+*.pem
+*.key
+*.ppk
+
+# AWS credentials
+.aws/
+
+# Logs
+*.log
+logs/
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+*.zip
