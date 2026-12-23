@@ -35,3 +35,5 @@ Thumbs.db
 *.bak
 *.zip
 
+# Allow AWS RDS public certificate
+!backend/certs/global-bundle.pem
